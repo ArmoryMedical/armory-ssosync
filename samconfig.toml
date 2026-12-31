@@ -7,7 +7,7 @@ s3_prefix = "ssosync"
 confirm_changeset = true
 capabilities = "CAPABILITY_IAM CAPABILITY_NAMED_IAM"
 disable_rollback = true
-parameter_overrides = "DeployPattern=\"App + secrets\" FunctionName=\"ssosync\" ScheduleExpression=\"rate(15 minutes)\" LogLevel=\"warn\" LogFormat=\"json\" MemorySize=\"128\" TimeOut=\"300\" SyncSuspended=\"ignore\" DryRun=\"live\" PrecacheOrgUnits=\"/\" SCIMEndpointUrl=\"https://scim.us-east-1.amazonaws.com/24d8e498-e041-70e9-d423-93648ad8cc20/scim/v2/\" Region=\"us-east-1\" IdentityStoreID=\"d-90661b21b9\" GoogleUserMatch=\"\" GoogleGroupMatch=\"*\" IgnoreGroups=\"\" IgnoreUsers=\"\" IncludeGroups=\"\" SyncMethod=\"groups\""
+parameter_overrides = "DeployPattern=\"App + secrets\" FunctionName=\"ssosync\" ScheduleExpression=\"rate(15 minutes)\" LogLevel=\"warn\" LogFormat=\"json\" MemorySize=\"128\" TimeOut=\"300\" SyncSuspended=\"ignore\" DryRun=\"live\" PrecacheOrgUnits=\"/\" SCIMEndpointUrl=\"https://scim.us-east-1.amazonaws.com/24d8e498-e041-70e9-d423-93648ad8cc20/scim/v2/\" Region=\"us-east-1\" IdentityStoreID=\"d-90661b21b9\" GoogleUserMatch=\"\" GoogleGroupMatch=\"email:aws-*\" IgnoreGroups=\"\" IgnoreUsers=\"\" IncludeGroups=\"\" SyncMethod=\"groups\""
 image_repositories = []
 
 [default.global.parameters]
